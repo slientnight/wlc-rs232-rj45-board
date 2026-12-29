@@ -1,0 +1,8 @@
+Qty,Value,Designators,Part (manufacturer part number),LCSC,Footprint
+5,100nF ceramic 2.5mm,"C1,C2,C3,C4,C5","any 0.1uF 50V ceramic, 2.5 mm lead pitch",,C_Disc_D3.0mm_W1.6mm_P2.50mm
+2,PicoBlade 1x4 1.25mm THT,"J1,J2",Molex 53048-0410,C588275,Molex_PicoBlade_53048-0410_1x04_P1.25mm_Horizontal
+2,RJ45 8P8C no LED,"J3,J4",Amphenol RJHSE-5080,C599441,RJ45_Amphenol_RJHSE5380
+1,"MAX3232EEPE+ (DIP-16, in socket)",U1,Analog Devices MAX3232EEPE+,C1544689,DIP-16_W7.62mm_Socket
+1,"16-pin DIP socket, 0.3 in",U1 socket,any 16-pin 7.62 mm DIP IC socket,,DIP-16_W7.62mm_Socket
+2,"1.25 mm 4-pin cable, double-ended, pin 1 to pin 1 (same direction)",-,"Molex PicoBlade / MX1.25 compatible, about 10 cm",,not on the board
+2,M2.5 x 5 screw,-,into the case heat-set inserts,,not on the board
