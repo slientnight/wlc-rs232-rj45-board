@@ -1,0 +1,7 @@
+Qty,Value,Designators,Part (manufacturer part number),LCSC,Footprint
+5,100nF 50V X7R,"C1,C2,C3,C4,C5",Yageo CC0603KRX7R9BB104,C14663,C_0603_1608Metric
+2,PicoBlade 1x4 1.25mm,"J1,J2",Molex 53261-0471,C696092,Molex_PicoBlade_53261-0471_1x04-1MP_P1.25mm_Horizontal
+2,RJ45 8P8C no LED,"J3,J4",Amphenol RJHSE-5080,C599441,RJ45_Amphenol_RJHSE5380
+1,SP3232EEN-L/TR,U1,MaxLinear SP3232EEN-L/TR,C9378,SOIC-16_3.9x9.9mm_P1.27mm
+2,"1.25 mm 4-pin cable, double-ended, pin 1 to pin 1 (same direction)",-,"Molex PicoBlade / MX1.25 compatible, about 10 cm",,not on the board
+2,M2.5 x 5 screw,-,into the case heat-set inserts,,not on the board

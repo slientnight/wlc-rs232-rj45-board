@@ -1,0 +1,9 @@
+*.dsn
+*.ses
+*.kicad_prl
+*-backups/
+freerouting.log
+gerbcheck_*.svg
+__pycache__/
+out_fab/
+out_diy/

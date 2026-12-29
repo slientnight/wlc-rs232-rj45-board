@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Run a program from the unpacked KiCad 10 Debian image without root or containers:
+# start it through the image's own dynamic loader and library paths.
+# Usage: kx kicad-cli ...   |   kx python3 script.py ...
+R=/var/tmp/kicad/rootfs
+prog="$1"; shift
+case "$prog" in
+  python3) bin="$R/usr/bin/python3" ;;
+  *) bin="$R/usr/bin/$prog" ;;
+esac
+LIBS="$R/usr/lib/x86_64-linux-gnu:$R/lib/x86_64-linux-gnu:$R/usr/lib:$R/usr/lib/x86_64-linux-gnu/kicad/plugins"
+export PYTHONHOME="$R/usr"
+export PYTHONPATH="$R/usr/lib/python3/dist-packages"
+export KICAD10_SYMBOL_DIR="$R/usr/share/kicad/symbols"
+export KICAD10_FOOTPRINT_DIR="$R/usr/share/kicad/footprints"
+export KICAD10_3DMODEL_DIR="$R/usr/share/kicad/3dmodels"
+export KICAD10_TEMPLATE_DIR="$R/usr/share/kicad/template"
+export KICAD_CONFIG_HOME="/var/tmp/kicad/config"
+export FONTCONFIG_FILE="$R/etc/fonts/fonts.conf"
+export FONTCONFIG_PATH="$R/etc/fonts"
+export GDK_PIXBUF_MODULE_FILE=""
+export XDG_DATA_DIRS="$R/usr/share"
+export HOME_SAVE="$HOME"
+mkdir -p "$KICAD_CONFIG_HOME"
+exec "$R/usr/lib64/ld-linux-x86-64.so.2" --library-path "$LIBS" "$bin" "$@"

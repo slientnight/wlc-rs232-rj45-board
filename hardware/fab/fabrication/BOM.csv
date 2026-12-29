@@ -1,0 +1,5 @@
+Comment,Designator,Footprint,LCSC Part #
+100nF 50V X7R,"C1,C2,C3,C4,C5",C_0603_1608Metric,C14663
+PicoBlade 1x4 1.25mm,"J1,J2",Molex_PicoBlade_53261-0471_1x04-1MP_P1.25mm_Horizontal,C696092
+RJ45 8P8C no LED,"J3,J4",RJ45_Amphenol_RJHSE5380,C599441
+SP3232EEN-L/TR,U1,SOIC-16_3.9x9.9mm_P1.27mm,C9378
